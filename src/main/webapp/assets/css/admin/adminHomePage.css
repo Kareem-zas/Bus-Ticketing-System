@@ -1,0 +1,134 @@
+/* Admin Home Page Styles */
+:root {
+    --primary-color: #0066ff;
+    --secondary-color: #1a1a1a;
+    --accent-color: #0052cc;
+    --text-color: #ffffff;
+    --light-gray: #2a2a2a;
+    --border-color: #444444;
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    background-color: #000000;
+    line-height: 1.6;
+}
+
+/* Welcome Section */
+.welcome-section {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #000000;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.welcome-section h1 {
+    color: var(--text-color);
+    margin-bottom: 20px;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.welcome-section p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+    color: #cccccc;
+}
+
+/* Quick Stats Section */
+.quick-stats {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.quick-stats h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    letter-spacing: -0.5px;
+    color: var(--text-color);
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.stat-box {
+    flex: 1;
+    background-color: #1a1a1a;
+    padding: 25px 15px;
+    border-radius: 12px;
+    margin: 0 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.stat-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.stat-box h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.stat-box p {
+    font-size: 28px;
+    margin: 15px 0 0 0;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .welcome-section h1 {
+        font-size: 32px;
+    }
+    
+    .welcome-section p {
+        font-size: 16px;
+    }
+    
+    .stats-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .stat-box {
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .stat-box {
+        padding: 25px 15px;
+    }
+    
+    .stat-box h3 {
+        font-size: 16px;
+    }
+    
+    .stat-box p {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,414 @@
+/* Manage Fare Rules Page Styles - Dark Theme */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 35px;
+    background-color: #252525;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.page-title {
+    font-size: 32px;
+    color: #ffffff;
+    margin: 0;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    position: relative;
+    padding-bottom: 12px;
+    margin-bottom: 10px;
+}
+
+.page-title:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 80px;
+    height: 3px;
+    background-color: #4d88ff; /* Blue accent */
+}
+
+/* Alert messages - Dark Theme */
+.alert {
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.alert-success {
+    background-color: #2d3436;
+    color: #ffffff;
+    border-left: 5px solid #4CAF50;
+    border-top: 1px solid #333;
+    border-right: 1px solid #333;
+    border-bottom: 1px solid #333;
+}
+
+.alert-danger {
+    background-color: #2d3436;
+    color: #ffffff;
+    border-left: 5px solid #e74c3c;
+    border-top: 1px solid #333;
+    border-right: 1px solid #333;
+    border-bottom: 1px solid #333;
+}
+
+.alert-warning {
+    background-color: #2d3436;
+    color: #ffffff;
+    border-left: 5px solid #f39c12;
+    border-top: 1px solid #333;
+    border-right: 1px solid #333;
+    border-bottom: 1px solid #333;
+}
+
+/* Button styles - Dark Theme with Colored Buttons */
+.btn {
+    display: inline-block;
+    font-weight: 600;
+    text-align: center;
+    vertical-align: middle;
+    padding: 12px 24px;
+    font-size: 15px;
+    line-height: 1.5;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.8px;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    margin: 0 8px;
+}
+
+.btn-primary {
+    color: #fff;
+    background-color: #2980b9; /* Blue color for Add button */
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #3498db;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-success {
+    color: #fff;
+    background-color: #27ae60; /* Green color for Edit button */
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #2ecc71;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-danger {
+    color: #fff;
+    background-color: #c0392b; /* Red color for Delete button */
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #e74c3c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-info {
+    color: #fff;
+    background-color: #8e44ad; /* Purple color for info buttons */
+    border: none;
+}
+
+.btn-info:hover {
+    background-color: #9b59b6;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Table styles - Dark Theme */
+.table-responsive {
+    overflow-x: auto;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.rules-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #2c3e50;
+    border: 1px solid #34495e;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.rules-table th, .rules-table td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid #34495e;
+}
+
+.rules-table th {
+    background-color: #1e2a38;
+    color: #fff;
+    font-weight: 600;
+    white-space: nowrap;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.rules-table tr:nth-child(even) {
+    background-color: #34495e;
+}
+
+.rules-table tr:nth-child(odd) {
+    background-color: #2c3e50;
+}
+
+.rules-table tr:hover {
+    background-color: #3c5876;
+}
+
+.rules-table .actions {
+    white-space: nowrap;
+    text-align: center;
+    min-width: 180px;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+/* Form styles - Dark Theme */
+.form-container {
+    background-color: #2c3e50;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    margin-bottom: 40px;
+    border: 1px solid #34495e;
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    z-index: 1;
+}
+
+.form-title {
+    font-size: 24px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #3498db;
+    color: #ffffff;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+}
+
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -20px;
+    margin-left: -20px;
+    margin-bottom: 10px;
+}
+
+.form-group {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+    padding-right: 20px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.form-control {
+    display: block;
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #ecf0f1;
+    background-color: #34495e;
+    border: 1px solid #486683;
+    border-radius: 4px;
+    transition: all 0.3s ease-in-out;
+}
+
+.form-control:focus {
+    border-color: #3498db;
+    outline: 0;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.25);
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #ecf0f1;
+    letter-spacing: 0.5px;
+    font-size: 16px;
+}
+
+.form-actions {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #34495e;
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+/* Stats cards - Dark Theme */
+.stats-grid {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.stats-card {
+    flex: 1;
+    min-width: 220px;
+    background: #34495e;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 25px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #486683;
+    position: relative;
+    overflow: hidden;
+}
+
+.stats-card:nth-child(1) {
+    border-top: 4px solid #3498db; /* Blue */
+}
+
+.stats-card:nth-child(2) {
+    border-top: 4px solid #27ae60; /* Green */
+}
+
+.stats-card:nth-child(3) {
+    border-top: 4px solid #f39c12; /* Yellow */
+}
+
+.stats-card:nth-child(4) {
+    border-top: 4px solid #e74c3c; /* Red */
+}
+
+.stats-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.stats-card-title {
+    font-size: 15px;
+    color: #bdc3c7;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+.stats-card-value {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ecf0f1;
+}
+
+/* Helpers */
+.text-right {
+    text-align: right;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Responsive styles */
+@media (max-width: 992px) {
+    .form-group {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 768px) {
+    .form-group {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .page-header .btn {
+        margin-top: 15px;
+        width: 100%;
+    }
+    
+    .actions .btn {
+        margin-bottom: 8px;
+        display: block;
+        width: 100%;
+    }
+    
+    .stats-grid {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .stats-card {
+        margin-bottom: 0;
+    }
+    
+    .form-container {
+        padding: 20px;
+    }
+    
+    .form-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .form-actions .btn {
+        margin-top: 0;
+        width: 100%;
+    }
+    
+    .page-title {
+        font-size: 24px;
+    }
+    
+    .container {
+        padding: 15px;
+    }
+    
+    .stats-card-value {
+        font-size: 24px;
+    }
+}
